@@ -2,7 +2,7 @@
 #include <string>
 using namespace std;
 
-// Admin inicial: usuario admin / clave admin123
+// Admin: usuario admin / clave admin123
 
 class Usuario {
 private:
