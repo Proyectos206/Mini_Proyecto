@@ -156,7 +156,6 @@ int buscarUsuario(string u) {
 	return -1;
 }
 
-// Ahora busca la cuenta por el usuario del titular
 int buscarCuentaPorUsuario(string u) {
 	for (int i = 0; i < cantCuentas; i++)
 		if (cuentas[i].getTitular() == u) return i;
@@ -221,7 +220,6 @@ void menuTrabajador() {
 				cantCuentas++;
 			}
 		} else if (op == 3) {
-			// Pide el usuario en lugar del numero de cuenta
 			string u = leerTexto("Usuario del cliente a depositar: ");
 			int i = buscarCuentaPorUsuario(u);
 			if (i == -1) cout << "Ese usuario no tiene cuenta.\n";
@@ -259,7 +257,6 @@ void menuCliente(string usuario) {
 			if (o == -1) {
 				cout << "No tiene cuentas registradas.\n";
 			} else {
-				// Pide el usuario destino en lugar del numero de cuenta
 				string destino = leerTexto("Usuario de la cuenta destino: ");
 				int d = buscarCuentaPorUsuario(destino);
 				if (d == -1 || d == o) cout << "Usuario destino invalido o no tiene cuenta.\n";
