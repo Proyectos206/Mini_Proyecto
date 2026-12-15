@@ -5,7 +5,7 @@ using namespace std;
 // Admin inicial: usuario admin / clave admin123
 
 class Usuario {
-protected:
+private:
     string usuario, clave, nombre, rol;
 
 public:
