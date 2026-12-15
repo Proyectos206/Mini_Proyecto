@@ -162,7 +162,7 @@ void menuTrabajador() {
             if (i == -1 || usuarios[i].getRol() != "CLIENTE") { cout << "Cliente no encontrado.\n"; }
             else {
                 int dep = leerNumero("Deposito inicial (0 si no hay): ");
-                cuentas[cantCuentas].setNumero(1001 + cantCuentas);
+                cuentas[cantCuentas].setNumero(0 + cantCuentas);
                 cuentas[cantCuentas].setTitular(u);
                 if (dep > 0) cuentas[cantCuentas].depositar(dep, "Deposito inicial");
                 cout << "Cuenta creada. Numero: " << cuentas[cantCuentas].getNumero() << "\n";
